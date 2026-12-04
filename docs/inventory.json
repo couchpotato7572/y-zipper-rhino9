@@ -1,0 +1,632 @@
+{
+  "status": "STATIC_ARCHIVE_INVENTORY",
+  "documents": [
+    {
+      "scope": "root",
+      "objects": 1027,
+      "scripts": [
+        {
+          "instance": "de73b0cc-4505-48f2-be2c-c9676c9be3d9",
+          "name": "C# Script",
+          "language": "*.*.csharp"
+        },
+        {
+          "instance": "3f878f69-c5d4-422b-beae-d5bae015c99b",
+          "name": "Python 3 Script",
+          "language": "*.*.python"
+        },
+        {
+          "instance": "b8f0f824-43d0-4da8-9c3e-9d2a30577550",
+          "name": "Python 3 Script",
+          "language": "*.*.python"
+        },
+        {
+          "instance": "6efae274-5381-4547-bb1c-f31708f8dd44",
+          "name": "Validate Rhino rail",
+          "language": "*.*.python"
+        },
+        {
+          "instance": "8a620a6c-8299-4880-94a1-31c0b5c9bfc9",
+          "name": "Project tooth chords",
+          "language": "*.*.python"
+        },
+        {
+          "instance": "07338498-6de5-48d0-b3a8-c451d89feff3",
+          "name": "Python 3 Script",
+          "language": "*.*.python"
+        },
+        {
+          "instance": "886ebcc6-7e54-4ea2-9f3d-565431d57b7d",
+          "name": "Python 3 Script",
+          "language": "*.*.python"
+        },
+        {
+          "instance": "6c8e5fa0-e0f7-4af3-886a-c6e1ae2f4473",
+          "name": "Python 3 Script",
+          "language": "*.*.python"
+        },
+        {
+          "instance": "e78d4936-91df-48f9-9eeb-76cc686a9ce1",
+          "name": "Python 3 Script",
+          "language": "*.*.python"
+        },
+        {
+          "instance": "81c93897-bbee-48fd-845c-502e3a5218c7",
+          "name": "Python 3 Script",
+          "language": "*.*.python"
+        },
+        {
+          "instance": "0defedd9-0935-48e9-9272-6a5db5b2eb1e",
+          "name": "Python 3 Script",
+          "language": "*.*.python"
+        },
+        {
+          "instance": "5275ea24-5b9b-4932-b387-a7be44d42ead",
+          "name": "Python 3 Script",
+          "language": "*.*.python"
+        },
+        {
+          "instance": "c35d7a16-759a-4f38-9b2a-341877f4de94",
+          "name": "Python 3 Script",
+          "language": "*.*.python"
+        },
+        {
+          "instance": "a7c3a997-38ae-4066-9656-74167fb83dcf",
+          "name": "Python 3 Script",
+          "language": "*.*.python"
+        },
+        {
+          "instance": "74ff59af-8550-49ab-ada9-52872ddd20eb",
+          "name": "Python 3 Script",
+          "language": "*.*.python"
+        },
+        {
+          "instance": "3b8e18ae-c905-4a2d-94ff-794c386f48ca",
+          "name": "Validate Rhino rail",
+          "language": "*.*.python"
+        },
+        {
+          "instance": "89f432f3-9719-4fcf-abf8-c5749e2610e1",
+          "name": "Project tooth chords",
+          "language": "*.*.python"
+        },
+        {
+          "instance": "3dcccc19-12cb-4ff4-9106-da1271e118ae",
+          "name": "Python 3 Script",
+          "language": "*.*.python"
+        },
+        {
+          "instance": "52f4351d-cf80-48af-b12e-ca6a41dc36a5",
+          "name": "Python 3 Script",
+          "language": "*.*.python"
+        },
+        {
+          "instance": "bcff13ba-b327-4f9e-8750-d9382cffa909",
+          "name": "Python 3 Script",
+          "language": "*.*.python"
+        },
+        {
+          "instance": "a366f37a-8fce-42b0-ad1c-5df26b994ef5",
+          "name": "Python 3 Script",
+          "language": "*.*.python"
+        },
+        {
+          "instance": "ac2cc6d4-01cc-42cf-9e9a-70e56365e19d",
+          "name": "Python 3 Script",
+          "language": "*.*.python"
+        }
+      ],
+      "clusters": 28
+    },
+    {
+      "scope": "root/3d8f58b4-76bc-4255-82cf-9fbf9bbcd5c2",
+      "objects": 11,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/ab7ce158-66d1-4e81-a3be-97debbd1da41",
+      "objects": 11,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/c575f20c-d3ce-4ddd-94eb-f9aa5601f558",
+      "objects": 11,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/54b07534-3584-4746-9c70-a34275909871",
+      "objects": 11,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/df9bcfef-1e65-4543-9974-0daeab82a707",
+      "objects": 11,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/37debf97-ba59-4aac-bff7-b1d557ee3a50",
+      "objects": 11,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/ed46780c-903a-4d7b-a296-5053de4d40fc",
+      "objects": 11,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/31920512-e871-41cc-b965-5ca5875a225b",
+      "objects": 11,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/d23ef7cf-9439-4a37-b4cc-771b39fb093d",
+      "objects": 11,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/c1541bd7-f76a-4e92-a144-022417a6e956",
+      "objects": 11,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/785d0538-dc69-4623-b000-1dc4d1c44f90",
+      "objects": 11,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/e02e465b-352a-4273-9261-99a933466e3e",
+      "objects": 11,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/7f2a3baf-781d-4962-b082-3ef8fb38084e",
+      "objects": 13,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/bd61e806-1110-4a71-959d-e5ea2d4da0f0",
+      "objects": 13,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/f628e188-9f3e-499a-8850-e1fe17859278",
+      "objects": 13,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/aab7cea8-fda9-4a1a-b732-c6ba64a27a72",
+      "objects": 23,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/c8d607aa-9c79-4047-aea1-b6c4583db3e3",
+      "objects": 23,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/ad690de4-c28a-4b39-8881-3ae6baecebdd",
+      "objects": 23,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/98deb434-6bec-46db-83af-cae38e7b0010",
+      "objects": 23,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/1208e090-de70-445a-912d-341f46657c5d",
+      "objects": 210,
+      "scripts": [],
+      "clusters": 12
+    },
+    {
+      "scope": "root/1208e090-de70-445a-912d-341f46657c5d/c646225a-9241-4d85-b91e-57b4a6456903",
+      "objects": 19,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/1208e090-de70-445a-912d-341f46657c5d/d64dbeec-62d7-49e0-91e1-79d206fef5b8",
+      "objects": 19,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/1208e090-de70-445a-912d-341f46657c5d/5092a266-c60a-40a8-9bc0-d11c53151a0c",
+      "objects": 12,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/1208e090-de70-445a-912d-341f46657c5d/e5c5694f-ea2b-4624-a1d7-f2f905e493d9",
+      "objects": 12,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/1208e090-de70-445a-912d-341f46657c5d/e6067fcf-c44a-48b5-b742-93ea8ad9b9ca",
+      "objects": 12,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/1208e090-de70-445a-912d-341f46657c5d/942c856f-602b-4bc4-a5ca-5085b4ae1eee",
+      "objects": 12,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/1208e090-de70-445a-912d-341f46657c5d/58a9cee4-1c46-4e39-8727-8ccd5649a007",
+      "objects": 12,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/1208e090-de70-445a-912d-341f46657c5d/672bdda2-597a-4a31-b6c5-8cafababe7df",
+      "objects": 12,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/1208e090-de70-445a-912d-341f46657c5d/0c9905d1-454e-4aa6-8866-3995562f7fc5",
+      "objects": 12,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/1208e090-de70-445a-912d-341f46657c5d/4524e1c9-aebf-4903-872b-3f3087b2f588",
+      "objects": 12,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/1208e090-de70-445a-912d-341f46657c5d/2aa9b901-e375-4c1a-baf8-596e2c3ccdef",
+      "objects": 12,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/1208e090-de70-445a-912d-341f46657c5d/a4a464dd-7edd-454e-9a79-c7c757d8193c",
+      "objects": 12,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/4568934b-cc61-46fe-9e6a-6d3ddd4ba52f",
+      "objects": 210,
+      "scripts": [],
+      "clusters": 12
+    },
+    {
+      "scope": "root/4568934b-cc61-46fe-9e6a-6d3ddd4ba52f/c646225a-9241-4d85-b91e-57b4a6456903",
+      "objects": 19,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/4568934b-cc61-46fe-9e6a-6d3ddd4ba52f/d64dbeec-62d7-49e0-91e1-79d206fef5b8",
+      "objects": 19,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/4568934b-cc61-46fe-9e6a-6d3ddd4ba52f/5092a266-c60a-40a8-9bc0-d11c53151a0c",
+      "objects": 12,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/4568934b-cc61-46fe-9e6a-6d3ddd4ba52f/e5c5694f-ea2b-4624-a1d7-f2f905e493d9",
+      "objects": 12,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/4568934b-cc61-46fe-9e6a-6d3ddd4ba52f/e6067fcf-c44a-48b5-b742-93ea8ad9b9ca",
+      "objects": 12,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/4568934b-cc61-46fe-9e6a-6d3ddd4ba52f/942c856f-602b-4bc4-a5ca-5085b4ae1eee",
+      "objects": 12,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/4568934b-cc61-46fe-9e6a-6d3ddd4ba52f/58a9cee4-1c46-4e39-8727-8ccd5649a007",
+      "objects": 12,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/4568934b-cc61-46fe-9e6a-6d3ddd4ba52f/672bdda2-597a-4a31-b6c5-8cafababe7df",
+      "objects": 12,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/4568934b-cc61-46fe-9e6a-6d3ddd4ba52f/0c9905d1-454e-4aa6-8866-3995562f7fc5",
+      "objects": 12,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/4568934b-cc61-46fe-9e6a-6d3ddd4ba52f/4524e1c9-aebf-4903-872b-3f3087b2f588",
+      "objects": 12,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/4568934b-cc61-46fe-9e6a-6d3ddd4ba52f/2aa9b901-e375-4c1a-baf8-596e2c3ccdef",
+      "objects": 12,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/4568934b-cc61-46fe-9e6a-6d3ddd4ba52f/a4a464dd-7edd-454e-9a79-c7c757d8193c",
+      "objects": 12,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/cae4314f-8d8e-43cd-b5b3-db2830623221",
+      "objects": 210,
+      "scripts": [],
+      "clusters": 12
+    },
+    {
+      "scope": "root/cae4314f-8d8e-43cd-b5b3-db2830623221/c646225a-9241-4d85-b91e-57b4a6456903",
+      "objects": 19,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/cae4314f-8d8e-43cd-b5b3-db2830623221/d64dbeec-62d7-49e0-91e1-79d206fef5b8",
+      "objects": 19,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/cae4314f-8d8e-43cd-b5b3-db2830623221/5092a266-c60a-40a8-9bc0-d11c53151a0c",
+      "objects": 12,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/cae4314f-8d8e-43cd-b5b3-db2830623221/e5c5694f-ea2b-4624-a1d7-f2f905e493d9",
+      "objects": 12,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/cae4314f-8d8e-43cd-b5b3-db2830623221/e6067fcf-c44a-48b5-b742-93ea8ad9b9ca",
+      "objects": 12,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/cae4314f-8d8e-43cd-b5b3-db2830623221/942c856f-602b-4bc4-a5ca-5085b4ae1eee",
+      "objects": 12,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/cae4314f-8d8e-43cd-b5b3-db2830623221/58a9cee4-1c46-4e39-8727-8ccd5649a007",
+      "objects": 12,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/cae4314f-8d8e-43cd-b5b3-db2830623221/672bdda2-597a-4a31-b6c5-8cafababe7df",
+      "objects": 12,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/cae4314f-8d8e-43cd-b5b3-db2830623221/0c9905d1-454e-4aa6-8866-3995562f7fc5",
+      "objects": 12,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/cae4314f-8d8e-43cd-b5b3-db2830623221/4524e1c9-aebf-4903-872b-3f3087b2f588",
+      "objects": 12,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/cae4314f-8d8e-43cd-b5b3-db2830623221/2aa9b901-e375-4c1a-baf8-596e2c3ccdef",
+      "objects": 12,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/cae4314f-8d8e-43cd-b5b3-db2830623221/a4a464dd-7edd-454e-9a79-c7c757d8193c",
+      "objects": 12,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/bc868a27-ea89-44b6-a701-480efaf2c1b3",
+      "objects": 9,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/cd4543c7-90f1-448f-a3fa-5f5444edbe87",
+      "objects": 9,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/f83fe1cd-714f-4aa6-9672-6bf1ac8ffcce",
+      "objects": 9,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/3c4d3250-5cd5-41bd-8fca-c77e09bec9e1",
+      "objects": 9,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/c1a47193-66a0-43d6-b84f-bc9f5d91c780",
+      "objects": 14,
+      "scripts": [],
+      "clusters": 3
+    },
+    {
+      "scope": "root/c1a47193-66a0-43d6-b84f-bc9f5d91c780/bdc16374-5b14-466e-93c7-38c8247bcbe7",
+      "objects": 21,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/c1a47193-66a0-43d6-b84f-bc9f5d91c780/278cbd6d-630c-4ce1-b084-8d21f39304a4",
+      "objects": 21,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/c1a47193-66a0-43d6-b84f-bc9f5d91c780/93401b35-005e-4b77-ab04-6f1d7689b29e",
+      "objects": 21,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/948819d0-d8ef-4fa3-b062-52e9f87a868b",
+      "objects": 17,
+      "scripts": [],
+      "clusters": 3
+    },
+    {
+      "scope": "root/948819d0-d8ef-4fa3-b062-52e9f87a868b/91a0a005-f641-4eba-bd8a-82b3ac28f1a9",
+      "objects": 21,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/948819d0-d8ef-4fa3-b062-52e9f87a868b/3afc58ba-21d9-402c-ba08-11be1f0b39a5",
+      "objects": 21,
+      "scripts": [],
+      "clusters": 0
+    },
+    {
+      "scope": "root/948819d0-d8ef-4fa3-b062-52e9f87a868b/6d82cf43-a8c5-4339-b2cd-aa2664c398d3",
+      "objects": 21,
+      "scripts": [],
+      "clusters": 0
+    }
+  ],
+  "libraries": {
+    "1b2ec1b3-ab86-44c1-81d4-176f567b3592": {
+      "name": "Human UI",
+      "saved_version": "0.8.8",
+      "saved_assembly": "HumanUI, Version=0.8.8.0, Culture=neutral, PublicKeyToken=null",
+      "objects": 129,
+      "components": {
+        "Launch Window": 2,
+        "Set Window Properties": 1,
+        "Add Elements": 2,
+        "Create Button": 11,
+        "Adjust Element Positioning": 8,
+        "Create Stack": 20,
+        "Adjust Element Appearance": 25,
+        "Value Listener": 21,
+        "Create Scroll Viewer": 1,
+        "Create Slider": 10,
+        "Create Expander": 2,
+        "Create Label": 16,
+        "Create Separator": 7,
+        "Create Text Box": 2,
+        "Create Radio Button": 1
+      },
+      "runtime_verified": false
+    },
+    "1c9de8a1-315f-4c56-af06-8f69fee80a7a": {
+      "name": "Pufferfish",
+      "saved_version": "3.0.0.0",
+      "saved_assembly": "Pufferfish, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "objects": 3,
+      "components": {
+        "Reparameterize Curve": 2,
+        "Rebuild Curve": 1
+      },
+      "runtime_verified": false
+    },
+    "4442bb24-c702-460c-a1e4-fcdd321eb886": {
+      "name": "Anemone",
+      "saved_version": "0.4",
+      "saved_assembly": "Anemone, Version=0.4.0.0, Culture=neutral, PublicKeyToken=null",
+      "objects": 2,
+      "components": {
+        "Loop Start": 1,
+        "Loop End": 1
+      },
+      "runtime_verified": false
+    },
+    "5f86fa9f-c62b-50e8-157b-b454ef3e00fa": {
+      "name": "Human",
+      "saved_version": "1.3.1",
+      "saved_assembly": "Human, Version=1.7.3.0, Culture=neutral, PublicKeyToken=null",
+      "objects": 1,
+      "components": {
+        "Bake Geometry": 1
+      },
+      "runtime_verified": false
+    },
+    "75c162fb-d2fc-433a-ae87-f0dc6f6da2b5": {
+      "name": "EleFront",
+      "saved_version": "0.1.0.0",
+      "saved_assembly": "EleFront, Version=0.4.1.0, Culture=neutral, PublicKeyToken=null",
+      "objects": 3,
+      "components": {
+        "Bake Objects": 2,
+        "Filter By Type": 1
+      },
+      "runtime_verified": false
+    },
+    "9d96da9c-9354-ef32-7983-0acb11a3d493": {
+      "name": "LunchBox",
+      "saved_version": "2025.5.5.0",
+      "saved_assembly": "LunchBox, Version=2025.5.5.0, Culture=neutral, PublicKeyToken=null",
+      "objects": 1,
+      "components": {
+        "Unroll Brep": 1
+      },
+      "runtime_verified": false
+    },
+    "d245ad73-c64f-494b-90c5-026bd3de00a2": {
+      "name": "Sasquatch",
+      "saved_version": "",
+      "saved_assembly": "Sasquatch, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "objects": 7,
+      "components": {
+        "Fillet Edges Variable": 5,
+        "Offset Brep": 2
+      },
+      "runtime_verified": false
+    }
+  }
+}

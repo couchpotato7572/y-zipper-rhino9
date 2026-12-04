@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "scope": "OFFLINE_STRUCTURAL_CHECKS_ONLY",
+  "archive_documents": 71,
+  "archive_chunks": 22033,
+  "embedded_scripts": 22,
+  "unchanged_core_geometry_nodes": 43,
+  "unresolved_wires": 0,
+  "duplicate_instance_guids": 0,
+  "rhino_9_tested": false
+}

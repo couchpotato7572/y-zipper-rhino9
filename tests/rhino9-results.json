@@ -1,0 +1,16 @@
+{
+  "status": "NOT_RUN",
+  "rhino_9_tested": false,
+  "reason": "No Rhino 9 executable or registered Rhino installation found in the available Windows environment.",
+  "geometry_engine_loaded": false,
+  "cases": [
+    {"name": "planar_cubic", "status": "NOT_RUN"},
+    {"name": "reversed_cubic", "status": "NOT_RUN"},
+    {"name": "nondefault_domain", "status": "NOT_RUN"},
+    {"name": "rational_nurbs", "status": "NOT_RUN"},
+    {"name": "spatial_cubic", "status": "NOT_RUN"},
+    {"name": "kinked_open", "status": "NOT_RUN"},
+    {"name": "closed_circle", "status": "NOT_RUN"},
+    {"name": "zero_length", "status": "NOT_RUN"}
+  ]
+}

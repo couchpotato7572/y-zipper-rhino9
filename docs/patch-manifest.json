@@ -1,0 +1,184 @@
+{
+  "status": "CANDIDATE_UNVERIFIED_IN_RHINO_9",
+  "source_commit": "67f1fd30c1f0aa750f590a577ded87650d06a6b6",
+  "source_sha256": "2a4c708cb30213439194a77e285328a00e526b261ce150cf5f5431da6b4be0ca",
+  "candidate_sha256": "8a288d3cc2105db52e5e77e1e6f5bf1d5f6340573d3936c71c089e01296362b8",
+  "objects": 1027,
+  "cluster_documents": 70,
+  "native_transport_replacements": 345,
+  "manual_input_id": "1f07b8e6-8a8f-4cf7-a890-adf1ad060c4d",
+  "changes": [
+    {
+      "original_index": 342,
+      "instance": "6efae274-5381-4547-bb1c-f31708f8dd44",
+      "script": "input_curve.py"
+    },
+    {
+      "original_index": 819,
+      "instance": "3b8e18ae-c905-4a2d-94ff-794c386f48ca",
+      "script": "input_curve.py"
+    },
+    {
+      "original_index": 380,
+      "instance": "8a620a6c-8299-4880-94a1-31c0b5c9bfc9",
+      "script": "project_segments.py"
+    },
+    {
+      "original_index": 833,
+      "instance": "89f432f3-9719-4fcf-abf8-c5749e2610e1",
+      "script": "project_segments.py"
+    },
+    {
+      "original_index": 417,
+      "instance": "07338498-6de5-48d0-b3a8-c451d89feff3",
+      "script": "orient_segments.py"
+    },
+    {
+      "original_index": 942,
+      "instance": "3dcccc19-12cb-4ff4-9106-da1271e118ae",
+      "script": "orient_segments.py"
+    },
+    {
+      "original_index": 571,
+      "instance": "81c93897-bbee-48fd-845c-502e3a5218c7",
+      "script": "arc_coordinates.py"
+    },
+    {
+      "original_index": 572,
+      "instance": "0defedd9-0935-48e9-9272-6a5db5b2eb1e",
+      "script": "arc_coordinates.py"
+    },
+    {
+      "original_index": 502,
+      "instance": "886ebcc6-7e54-4ea2-9f3d-565431d57b7d",
+      "script": "trim_lengths.py"
+    },
+    {
+      "original_index": 546,
+      "fix": "Duplicate curves before Reverse"
+    }
+  ],
+  "removed_original_indices": [
+    379,
+    381,
+    382,
+    829,
+    837,
+    840,
+    940
+  ],
+  "removed_preexisting_dangling_sources": [
+    {
+      "scope": "root",
+      "param": "Geometry",
+      "source": "eac3c4af-63ea-4c92-85ff-6119f83b768c"
+    },
+    {
+      "scope": "root",
+      "param": "Geometry",
+      "source": "bb2a9ba6-2cac-49bd-97dd-db80de8da44c"
+    },
+    {
+      "scope": "root",
+      "param": "Geometry",
+      "source": "54aaa9b1-2110-4831-929c-1473609d1720"
+    },
+    {
+      "scope": "root",
+      "param": "Bake",
+      "source": "7c34720c-a9c2-4586-a8f9-5f9c6b017d55"
+    },
+    {
+      "scope": "root",
+      "param": "Repeat",
+      "source": "b19e5be8-10c9-44d5-94b1-7beacb77355a"
+    },
+    {
+      "scope": "root",
+      "param": "Trigger",
+      "source": "76ec70b0-4806-4a8d-9cf3-c80a55435ad0"
+    },
+    {
+      "scope": "root",
+      "param": "Data",
+      "source": "40f88f53-fdab-4308-b73a-41b54e274874"
+    },
+    {
+      "scope": "root",
+      "param": "Data",
+      "source": "44a6a2e3-fb71-47ed-8ed3-f94a1bb16022"
+    },
+    {
+      "scope": "root",
+      "param": "Data",
+      "source": "1fc2b6a1-8ed6-4e32-8f0d-aa52966d21b1"
+    }
+  ],
+  "removed_preexisting_stale_group_members": [
+    {
+      "scope": "root",
+      "group": "08dec7ad-7fd7-4be7-8147-df9f02b97997",
+      "member": "ada3c469-df90-4c22-8a28-19c4b28334bf"
+    },
+    {
+      "scope": "root",
+      "group": "08dec7ad-7fd7-4be7-8147-df9f02b97997",
+      "member": "4adb0578-115a-49be-8202-adafcb590bec"
+    },
+    {
+      "scope": "root",
+      "group": "08dec7ad-7fd7-4be7-8147-df9f02b97997",
+      "member": "4661b429-5007-4c36-828d-898b3360c04c"
+    },
+    {
+      "scope": "root",
+      "group": "08dec7ad-7fd7-4be7-8147-df9f02b97997",
+      "member": "b2f99b18-99c1-406e-adca-aa7b86588342"
+    },
+    {
+      "scope": "root",
+      "group": "29923d9f-d8c0-4149-b1df-3932c4d784d1",
+      "member": "c429ecaf-b4a2-4d69-983b-eec5ab5d248d"
+    },
+    {
+      "scope": "root",
+      "group": "29923d9f-d8c0-4149-b1df-3932c4d784d1",
+      "member": "ede43dce-c26d-4d8b-a274-ee81b4490382"
+    },
+    {
+      "scope": "root",
+      "group": "29923d9f-d8c0-4149-b1df-3932c4d784d1",
+      "member": "4dab09ac-f014-47d2-8a56-48270db2523f"
+    },
+    {
+      "scope": "root",
+      "group": "29923d9f-d8c0-4149-b1df-3932c4d784d1",
+      "member": "22853c5f-4c94-4763-b4bf-c58531abdbd7"
+    },
+    {
+      "scope": "root",
+      "group": "29923d9f-d8c0-4149-b1df-3932c4d784d1",
+      "member": "5fe08d49-18a6-4fcc-b39e-734b8444cd94"
+    },
+    {
+      "scope": "root",
+      "group": "29923d9f-d8c0-4149-b1df-3932c4d784d1",
+      "member": "21c172a8-e8d5-41d0-886a-c6d360245bd5"
+    },
+    {
+      "scope": "root",
+      "group": "29923d9f-d8c0-4149-b1df-3932c4d784d1",
+      "member": "f8541de0-e656-44a0-b4b8-f1e4d9cbb6f1"
+    },
+    {
+      "scope": "root",
+      "group": "29923d9f-d8c0-4149-b1df-3932c4d784d1",
+      "member": "fefebc6c-1855-4dbe-872c-07957dd9b298"
+    },
+    {
+      "scope": "root",
+      "group": "2ae40192-072d-434f-8c7c-cf0558616228",
+      "member": "e4b655d3-0fd1-4279-a2a7-aba42e1acb74"
+    }
+  ]
+}

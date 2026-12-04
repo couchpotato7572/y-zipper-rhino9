@@ -1,0 +1,106 @@
+{
+  "target": "Rhino 9 / Grasshopper 1 / Windows",
+  "status": "RUNTIME_UNVERIFIED",
+  "binary_dependencies_bundled": false,
+  "note": "Saved versions describe the upstream environment; they are not tested Rhino 9 version pins.",
+  "plugins": [
+    {
+      "name": "Human UI",
+      "saved_version": "0.8.8",
+      "saved_assembly": "HumanUI, Version=0.8.8.0, Culture=neutral, PublicKeyToken=null",
+      "objects": 129,
+      "components": {
+        "Launch Window": 2,
+        "Set Window Properties": 1,
+        "Add Elements": 2,
+        "Create Button": 11,
+        "Adjust Element Positioning": 8,
+        "Create Stack": 20,
+        "Adjust Element Appearance": 25,
+        "Value Listener": 21,
+        "Create Scroll Viewer": 1,
+        "Create Slider": 10,
+        "Create Expander": 2,
+        "Create Label": 16,
+        "Create Separator": 7,
+        "Create Text Box": 2,
+        "Create Radio Button": 1
+      },
+      "runtime_verified": false
+    },
+    {
+      "name": "Pufferfish",
+      "saved_version": "3.0.0.0",
+      "saved_assembly": "Pufferfish, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "objects": 3,
+      "components": {
+        "Reparameterize Curve": 2,
+        "Rebuild Curve": 1
+      },
+      "runtime_verified": false
+    },
+    {
+      "name": "Anemone",
+      "saved_version": "0.4",
+      "saved_assembly": "Anemone, Version=0.4.0.0, Culture=neutral, PublicKeyToken=null",
+      "objects": 2,
+      "components": {
+        "Loop Start": 1,
+        "Loop End": 1
+      },
+      "runtime_verified": false
+    },
+    {
+      "name": "Human",
+      "saved_version": "1.3.1",
+      "saved_assembly": "Human, Version=1.7.3.0, Culture=neutral, PublicKeyToken=null",
+      "objects": 1,
+      "components": {
+        "Bake Geometry": 1
+      },
+      "runtime_verified": false
+    },
+    {
+      "name": "EleFront",
+      "saved_version": "0.1.0.0",
+      "saved_assembly": "EleFront, Version=0.4.1.0, Culture=neutral, PublicKeyToken=null",
+      "objects": 3,
+      "components": {
+        "Bake Objects": 2,
+        "Filter By Type": 1
+      },
+      "runtime_verified": false
+    },
+    {
+      "name": "LunchBox",
+      "saved_version": "2025.5.5.0",
+      "saved_assembly": "LunchBox, Version=2025.5.5.0, Culture=neutral, PublicKeyToken=null",
+      "objects": 1,
+      "components": {
+        "Unroll Brep": 1
+      },
+      "runtime_verified": false
+    },
+    {
+      "name": "Sasquatch",
+      "saved_version": "",
+      "saved_assembly": "Sasquatch, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "objects": 7,
+      "components": {
+        "Fillet Edges Variable": 5,
+        "Offset Brep": 2
+      },
+      "runtime_verified": false
+    }
+  ],
+  "removed": [
+    "Telepathy"
+  ],
+  "human_ui_test_candidate": {
+    "version": "0.8.11-beta.1",
+    "status": "NOT_TESTED_WITH_THIS_DEFINITION",
+    "source": "https://github.com/andylebihan/humanui/blob/fix-net10-window-drag/beta/human-ui-0.8.11-beta.1-rh8_0-any.yak",
+    "discussion": "https://discourse.mcneel.com/t/new-humanui-for-rhino-8-wip-for-testing/219339"
+  },
+  "rhino_net_guidance": "https://developer.rhino3d.com/en/guides/rhinocommon/moving-to-dotnet-core/"
+}
