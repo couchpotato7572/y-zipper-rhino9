@@ -1,0 +1,10 @@
+{
+  "status": "NOT_RUN",
+  "rhino9_tested": false,
+  "original_zipper_geometry_tested": false,
+  "blockers": [
+    "No Rhino 9 installation available in this environment.",
+    "No known-good original-design reference assembly or failing .3dm model supplied."
+  ],
+  "cases": []
+}

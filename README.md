@@ -1,5 +1,7 @@
 # Y-Zipper Design Tool — Rhino 9 migration candidate
 
+An incremental sectional-engine experiment is available in **`Y-zippers-sectional.gh`** and `zipper_engine/`. Read [its status, architecture, and blockers](docs/SECTIONAL_ENGINE.md). It requires a genuine original-design reference assembly; that asset is not bundled. The legacy definition below remains unchanged for comparison.
+
 **Modified project; NOT tested in Rhino 9. This is not a verified working Rhino 9 release.**
 
 Changes are embedded in the actual **Y-zippers.gh**. `original/Y-zippers.gh` and `original/README.md` preserve upstream. All four reference images and the MIT license are retained. See [port details](docs/PORT_REPORT.md) and [test status](tests/TESTING.md).

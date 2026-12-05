@@ -1,0 +1,8 @@
+{
+  "status": "ACCEPTANCE_BLOCKED",
+  "numerical_results": "engine-results.json",
+  "rhino_results": "rhino9-sectional-results.json",
+  "required_original_baseline": "Three actual known-good straight MIT zipper components with pitch, units, and geometric fidelity audited",
+  "completed_scope": ["Numerical spline sampling", "Rotation-minimizing frames", "Indexed section construction", "Topology/collision/flattening modules", "Unrun Rhino adapter and separate Grasshopper entry point"],
+  "not_completed": ["Verified procedural reconstruction of MIT tooth profiles", "Rigid tooth and flexible carrier behavior", "Known-good master capture", "Full live legacy UI integration", "Actual Rhino 9 zipper suite", "Exact screenshot failure reproduction", "Manufacturing and export validation"]
+}

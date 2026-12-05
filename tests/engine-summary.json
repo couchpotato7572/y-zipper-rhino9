@@ -1,0 +1,54 @@
+{
+  "status": "NUMERICAL_TESTS_PASS_ACCEPTANCE_BLOCKED",
+  "engine_unit_tests": 18,
+  "numerical_fixtures": 15,
+  "original_zipper_geometry_tested": false,
+  "rhino9_tested": false,
+  "connected_coupon_components": [
+    3
+  ],
+  "invalid_coupon_faces": 0,
+  "frame_discontinuities": 0,
+  "incomplete_collision_checks": [
+    "multiple_inflections",
+    "looping_planar",
+    "helix",
+    "looping_spatial",
+    "changing_torsion",
+    "complex_spatial"
+  ],
+  "collision_fixtures": [
+    {
+      "fixture": "rapid_curvature",
+      "regions": 5867
+    }
+  ],
+  "coupon_strain_exceeding_two_percent": [
+    "smooth_s",
+    "tight_bend",
+    "multiple_inflections",
+    "looping_planar",
+    "rapid_curvature",
+    "helix",
+    "spatial_s",
+    "looping_spatial",
+    "changing_torsion",
+    "complex_spatial",
+    "near_zero_curvature",
+    "rational_nurbs",
+    "different_domain",
+    "reversed_s"
+  ],
+  "runtime_seconds_range": [
+    1.0826289000106044,
+    41.577115799998865
+  ],
+  "note": "These timings/clearances apply only to numerical test coupons, not actual zipper generation. A passing unit suite is not geometry acceptance.",
+  "blockers": [
+    "Original-design master capture and fidelity comparison",
+    "Actual failing .3dm/.gh/settings",
+    "Rhino 9 native load/recompute suite",
+    "Procedural MIT tooth generation and full live legacy UI integration",
+    "Manufacturing/export and carrier-skin flattening acceptance"
+  ]
+}

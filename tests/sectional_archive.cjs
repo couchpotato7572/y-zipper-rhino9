@@ -1,0 +1,12 @@
+'use strict';
+const fs=require('fs'),assert=require('assert/strict'),path=require('path'),A=require('../tools/gh_archive.cjs');
+const dir=path.resolve(__dirname,'..'),root=A.decode(fs.readFileSync(path.join(dir,'Y-zippers-sectional.gh'))),obs=A.objects(root);
+assert.equal(obs.chunks.length,4);const ids=new Set();let code;
+A.walk(root,c=>{const id=A.val(c,'InstanceGuid');if(id){assert(!ids.has(id));ids.add(id);}if(c.name==='Script')code=Buffer.from(A.val(c,'Text'),'base64').toString();});
+A.walk(root,c=>{const refs=c.items.filter(i=>i.name==='Source');if(A.item(c,'SourceCount'))assert.equal(A.val(c,'SourceCount'),refs.length);for(const ref of refs)assert(ids.has(ref.value));});
+assert.equal(code,fs.readFileSync(path.join(dir,'scripts/sectional_component.py'),'utf8'));
+const component=obs.chunks[3].chunks[0],pd=A.child(component,'ParameterData');
+assert.equal(A.val(pd,'InputCount'),3);assert.equal(A.val(pd,'OutputCount'),4);
+assert.equal(pd.chunks.filter(c=>c.name==='OutputParam').length,4);
+assert(obs.chunks.every(o=>!A.val(o,'Lib')));
+console.log(JSON.stringify({status:'PASS',scope:'SECTIONAL_DEFINITION_STATIC_INTEGRITY',objects:4,rhino9_tested:false}));
