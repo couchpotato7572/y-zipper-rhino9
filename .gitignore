@@ -21,3 +21,7 @@ ehthumbs.db
 *.swp
 *.swo
 *~
+
+# Python caches
+__pycache__/
+*.py[cod]
